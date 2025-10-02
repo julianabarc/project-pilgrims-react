@@ -1,0 +1,64 @@
+.page {
+  padding: 40px 20px;
+  text-align: center;
+  color: #003366;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.page-description {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.info-list li {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.back-button {
+  display: inline-block;
+  font-size: 16px;
+  color: #003366;
+  text-decoration: none;
+  border: 1px solid #003366;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #e0ebf5;
+}
+
+/* Animações suaves */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.fade-in-delay {
+  animation: fadeIn 1s ease-out;
+}

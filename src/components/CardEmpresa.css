@@ -1,0 +1,129 @@
+.card-empresa {
+  background-color: #e7f1ff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18px;
+  color: #003366;
+  text-align: left;
+}
+
+.card-empresa h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.endereco-link {
+  color: #0d6efd;
+}
+
+.info {
+  margin: 10px 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.social {
+  background-color: white;
+  border: 2px solid;
+  color: inherit;
+  padding: 10px 16px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.button.social:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-2px);
+}
+
+.whats {
+  border-color: #25d366;
+  color: #25d366;
+}
+
+.insta {
+  border-color: #e1306c;
+  color: #e1306c;
+}
+
+.face {
+  border-color: #3b5998;
+  color: #3b5998;
+}
+
+.ver-mais {
+  background-color: white;
+  color: #003366;
+  border: 2px solid #003366;
+  border-radius: 10px;
+  padding: 8px 20px;
+  font-weight: 500;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ver-mais:hover {
+  background-color: #f0f6ff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.extra-info {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: justify;
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.fade-in-delay {
+  animation: fadeIn 1.2s ease-out;
+}
